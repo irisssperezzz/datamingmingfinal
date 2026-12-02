@@ -1,0 +1,9 @@
+# Python 3.11 or newer is required (scikit-learn 1.9 does not support 3.10).
+# Versions are pinned to the ones the notebook used to train and save the models.
+# A saved scikit-learn/XGBoost model should be loaded with the same versions it was saved with.
+scikit-learn==1.9.1
+xgboost==3.4.1
+pandas
+numpy
+joblib
+flask

@@ -1,0 +1,9 @@
+Attribute,Version,F1,ROC_AUC,Recall,EOD,FPR_diff,AOD
+Debtor,Baseline,0.776,0.918,0.797,0.077,0.2,0.138
+Debtor,Reweighed,0.761,0.91,0.786,0.014,0.105,0.059
+Tuition_unpaid,Baseline,0.776,0.918,0.797,0.255,0.662,0.459
+Tuition_unpaid,Reweighed,0.751,0.906,0.783,0.099,0.398,0.249
+No_scholarship,Baseline,0.776,0.918,0.797,0.182,0.112,0.147
+No_scholarship,Reweighed,0.763,0.905,0.779,0.093,0.026,0.06
+Mature,Baseline,0.776,0.918,0.797,0.219,0.096,0.157
+Mature,Reweighed,0.774,0.917,0.794,0.153,-0.018,0.068

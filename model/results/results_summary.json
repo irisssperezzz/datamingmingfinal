@@ -1,0 +1,19 @@
+{
+ "n_model": 4374,
+ "n_unseen": 50,
+ "n_train": 3499,
+ "n_test": 875,
+ "overall_dropout_rate": 0.32121627800640146,
+ "best_model_per_phase": {
+  "P0_enrollment": "XGB",
+  "P1_after_sem1": "LR",
+  "P2_after_sem2": "XGB"
+ },
+ "unseen_scores": {
+  "Accuracy": 0.94,
+  "Precision": 0.9333333333333333,
+  "Recall": 0.875,
+  "F1": 0.9032258064516129,
+  "ROC_AUC": 0.9705882352941178
+ }
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Dropout Early Warning</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="seal">EW</div>
+      <div>
+        <h1>Student Dropout Early Warning</h1>
+        <p class="sub">CSE 15 Final Project &middot; Fairness-aware dropout prediction</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#one" data-tab="one" class="active">One student</a>
+      <a href="#batch" data-tab="batch">Upload a file</a>
+      <a href="#about" data-tab="about">About the model</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ ONE STUDENT ============ -->
+<section id="tab-one" class="tab">
+  <h2>Check one student</h2>
+  <p class="lead">Fill in the form or load one of the 50 unseen students, then press <b>Predict</b>. Change any value and predict again to see how the risk moves.</p>
+
+  <div class="panel">
+    <div class="controls">
+      <div class="lbl">When are we predicting?</div>
+      <div>
+        <span class="seg" id="phase-seg">
+          <label><input type="radio" name="phase" value="P0_enrollment"> At enrollment</label>
+          <label class="on"><input type="radio" name="phase" value="P1_after_sem1" checked> After Semester 1 (recommended)</label>
+        </span>
+      </div>
+      <div class="lbl">Load an unseen student</div>
+      <div>
+        <select id="sample-select"><option value="">(choose)</option></select>
+        <button type="button" id="btn-reset">Reset to defaults</button>
+        <span id="sample-note" class="note-chip"></span>
+      </div>
+    </div>
+  </div>
+
+  <form id="student-form" class="form-grid" autocomplete="off"></form>
+
+  <div class="actions">
+    <button type="button" id="btn-predict" class="primary">Predict dropout risk</button>
+    <span class="muted">A student is flagged when the predicted risk is 50% or higher.</span>
+  </div>
+
+  <div id="one-error" class="error" hidden></div>
+  <div id="one-result" hidden></div>
+</section>
+
+<!-- ============ BATCH ============ -->
+<section id="tab-batch" class="tab" hidden>
+  <h2>Predict for a whole file</h2>
+  <p class="lead">Upload a CSV with the same columns as the UCI dataset (the original <code>;</code> file or a normal <code>,</code> CSV). Extra columns are ignored.
+     If the file has a <code>Target</code> column (the real outcome), the page also scores the model, overall and per student group.</p>
+
+  <div class="panel">
+    <div class="controls">
+      <div class="lbl">Phase</div>
+      <div>
+        <select id="batch-phase">
+          <option value="P1_after_sem1">After Semester 1 (recommended)</option>
+          <option value="P0_enrollment">At enrollment</option>
+        </select>
+      </div>
+      <div class="lbl">CSV file</div>
+      <div><input type="file" id="batch-file" accept=".csv,text/csv"></div>
+    </div>
+    <div class="callout info" style="margin-bottom:0">For the forum, use <code>sample_data/unseen_demo_data.csv</code>: 50 students the model never saw during training or testing.
+      <code>new_students_no_target.csv</code> is the same file without the answers, the way a school would really use it.</div>
+  </div>
+  <div class="actions"><button type="button" id="btn-batch" class="primary">Run predictions</button></div>
+
+  <div id="batch-error" class="error" hidden></div>
+  <div id="batch-result" hidden></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="tab-about" class="tab" hidden>
+  <h2>About the model</h2>
+  <div id="about-body">Loading...</div>
+</section>
+
+</main>
+
+<footer>
+  Data: Realinho et al. (2022), <i>Predict Students' Dropout and Academic Success</i>, UCI Machine Learning Repository.
+  This tool supports advisers; it does not decide anything about a student by itself.
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

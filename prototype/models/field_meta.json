@@ -1,0 +1,1231 @@
+{
+ "fields": [
+  {
+   "name": "Course",
+   "section": "Programme and admission",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 33,
+     "label": "33 - Biofuel Production Technologies"
+    },
+    {
+     "value": 171,
+     "label": "171 - Animation and Multimedia Design"
+    },
+    {
+     "value": 8014,
+     "label": "8014 - Social Service (evening)"
+    },
+    {
+     "value": 9003,
+     "label": "9003 - Agronomy"
+    },
+    {
+     "value": 9070,
+     "label": "9070 - Communication Design"
+    },
+    {
+     "value": 9085,
+     "label": "9085 - Veterinary Nursing"
+    },
+    {
+     "value": 9119,
+     "label": "9119 - Informatics Engineering"
+    },
+    {
+     "value": 9130,
+     "label": "9130 - Equinculture"
+    },
+    {
+     "value": 9147,
+     "label": "9147 - Management"
+    },
+    {
+     "value": 9238,
+     "label": "9238 - Social Service"
+    },
+    {
+     "value": 9254,
+     "label": "9254 - Tourism"
+    },
+    {
+     "value": 9500,
+     "label": "9500 - Nursing"
+    },
+    {
+     "value": 9556,
+     "label": "9556 - Oral Hygiene"
+    },
+    {
+     "value": 9670,
+     "label": "9670 - Advertising and Marketing Management"
+    },
+    {
+     "value": 9773,
+     "label": "9773 - Journalism and Communication"
+    },
+    {
+     "value": 9853,
+     "label": "9853 - Basic Education"
+    },
+    {
+     "value": 9991,
+     "label": "9991 - Management (evening)"
+    }
+   ],
+   "default": 9500
+  },
+  {
+   "name": "Daytime/evening attendance",
+   "section": "Programme and admission",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "0 - Evening"
+    },
+    {
+     "value": 1,
+     "label": "1 - Daytime"
+    }
+   ],
+   "default": 1
+  },
+  {
+   "name": "Application mode",
+   "section": "Programme and admission",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 1,
+     "label": "1 - 1st phase, general contingent"
+    },
+    {
+     "value": 2,
+     "label": "2 - Ordinance No. 612/93"
+    },
+    {
+     "value": 5,
+     "label": "5 - 1st phase, special contingent (Azores)"
+    },
+    {
+     "value": 7,
+     "label": "7 - Holders of other higher courses"
+    },
+    {
+     "value": 10,
+     "label": "10 - Ordinance No. 854-B/99"
+    },
+    {
+     "value": 15,
+     "label": "15 - International student (bachelor)"
+    },
+    {
+     "value": 16,
+     "label": "16 - 1st phase, special contingent (Madeira)"
+    },
+    {
+     "value": 17,
+     "label": "17 - 2nd phase, general contingent"
+    },
+    {
+     "value": 18,
+     "label": "18 - 3rd phase, general contingent"
+    },
+    {
+     "value": 26,
+     "label": "26 - Ordinance No. 533-A/99, item b2 (different plan)"
+    },
+    {
+     "value": 27,
+     "label": "27 - Ordinance No. 533-A/99, item b3 (other institution)"
+    },
+    {
+     "value": 39,
+     "label": "39 - Over 23 years old"
+    },
+    {
+     "value": 42,
+     "label": "42 - Transfer"
+    },
+    {
+     "value": 43,
+     "label": "43 - Change of course"
+    },
+    {
+     "value": 44,
+     "label": "44 - Technological specialization diploma holders"
+    },
+    {
+     "value": 51,
+     "label": "51 - Change of institution/course"
+    },
+    {
+     "value": 53,
+     "label": "53 - Short cycle diploma holders"
+    },
+    {
+     "value": 57,
+     "label": "57 - Change of institution/course (international)"
+    }
+   ],
+   "default": 1
+  },
+  {
+   "name": "Application order",
+   "section": "Programme and admission",
+   "help": "0 = first choice, 9 = last choice",
+   "type": "number",
+   "min": 0.0,
+   "max": 9.0,
+   "step": 1,
+   "default": 1.0
+  },
+  {
+   "name": "Previous qualification",
+   "section": "Programme and admission",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 1,
+     "label": "1 - Secondary education"
+    },
+    {
+     "value": 2,
+     "label": "2 - Higher education, bachelor's"
+    },
+    {
+     "value": 3,
+     "label": "3 - Higher education, degree"
+    },
+    {
+     "value": 4,
+     "label": "4 - Higher education, master's"
+    },
+    {
+     "value": 5,
+     "label": "5 - Higher education, doctorate"
+    },
+    {
+     "value": 6,
+     "label": "6 - Frequency of higher education"
+    },
+    {
+     "value": 9,
+     "label": "9 - 12th year, not completed"
+    },
+    {
+     "value": 10,
+     "label": "10 - 11th year, not completed"
+    },
+    {
+     "value": 12,
+     "label": "12 - Other, 11th year"
+    },
+    {
+     "value": 14,
+     "label": "14 - 10th year"
+    },
+    {
+     "value": 15,
+     "label": "15 - 10th year, not completed"
+    },
+    {
+     "value": 19,
+     "label": "19 - Basic education 3rd cycle (9th-11th year)"
+    },
+    {
+     "value": 38,
+     "label": "38 - Basic education 2nd cycle (6th-8th year)"
+    },
+    {
+     "value": 39,
+     "label": "39 - Technological specialization course"
+    },
+    {
+     "value": 40,
+     "label": "40 - Higher education, degree (1st cycle)"
+    },
+    {
+     "value": 42,
+     "label": "42 - Professional higher technical course"
+    },
+    {
+     "value": 43,
+     "label": "43 - Higher education, master (2nd cycle)"
+    }
+   ],
+   "default": 1
+  },
+  {
+   "name": "Previous qualification (grade)",
+   "section": "Programme and admission",
+   "help": "0 to 200 scale",
+   "type": "number",
+   "min": 95.0,
+   "max": 190.0,
+   "step": 0.01,
+   "default": 133.1
+  },
+  {
+   "name": "Admission grade",
+   "section": "Programme and admission",
+   "help": "0 to 200 scale",
+   "type": "number",
+   "min": 95.0,
+   "max": 190.0,
+   "step": 0.01,
+   "default": 126.1
+  },
+  {
+   "name": "Gender",
+   "section": "Personal",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "0 - Female"
+    },
+    {
+     "value": 1,
+     "label": "1 - Male"
+    }
+   ],
+   "default": 0
+  },
+  {
+   "name": "Age at enrollment",
+   "section": "Personal",
+   "help": "",
+   "type": "number",
+   "min": 17.0,
+   "max": 70.0,
+   "step": 1,
+   "default": 20.0
+  },
+  {
+   "name": "Marital status",
+   "section": "Personal",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 1,
+     "label": "1 - Single"
+    },
+    {
+     "value": 2,
+     "label": "2 - Married"
+    },
+    {
+     "value": 3,
+     "label": "3 - Widower"
+    },
+    {
+     "value": 4,
+     "label": "4 - Divorced"
+    },
+    {
+     "value": 5,
+     "label": "5 - Facto union"
+    },
+    {
+     "value": 6,
+     "label": "6 - Legally separated"
+    }
+   ],
+   "default": 1
+  },
+  {
+   "name": "Nacionality",
+   "section": "Personal",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 1,
+     "label": "1 - Portuguese"
+    },
+    {
+     "value": 2,
+     "label": "2 - German"
+    },
+    {
+     "value": 6,
+     "label": "6 - Spanish"
+    },
+    {
+     "value": 11,
+     "label": "11 - Italian"
+    },
+    {
+     "value": 13,
+     "label": "13 - Dutch"
+    },
+    {
+     "value": 14,
+     "label": "14 - English"
+    },
+    {
+     "value": 17,
+     "label": "17 - Lithuanian"
+    },
+    {
+     "value": 21,
+     "label": "21 - Angolan"
+    },
+    {
+     "value": 22,
+     "label": "22 - Cape Verdean"
+    },
+    {
+     "value": 24,
+     "label": "24 - Guinean"
+    },
+    {
+     "value": 25,
+     "label": "25 - Mozambican"
+    },
+    {
+     "value": 26,
+     "label": "26 - Santomean"
+    },
+    {
+     "value": 32,
+     "label": "32 - Turkish"
+    },
+    {
+     "value": 41,
+     "label": "41 - Brazilian"
+    },
+    {
+     "value": 62,
+     "label": "62 - Romanian"
+    },
+    {
+     "value": 100,
+     "label": "100 - Moldovan"
+    },
+    {
+     "value": 101,
+     "label": "101 - Mexican"
+    },
+    {
+     "value": 103,
+     "label": "103 - Ukrainian"
+    },
+    {
+     "value": 105,
+     "label": "105 - Russian"
+    },
+    {
+     "value": 108,
+     "label": "108 - Cuban"
+    },
+    {
+     "value": 109,
+     "label": "109 - Colombian"
+    }
+   ],
+   "default": 1
+  },
+  {
+   "name": "International",
+   "section": "Personal",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "0 - No"
+    },
+    {
+     "value": 1,
+     "label": "1 - Yes"
+    }
+   ],
+   "default": 0
+  },
+  {
+   "name": "Displaced",
+   "section": "Personal",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "0 - No"
+    },
+    {
+     "value": 1,
+     "label": "1 - Yes"
+    }
+   ],
+   "default": 1
+  },
+  {
+   "name": "Educational special needs",
+   "section": "Personal",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "0 - No"
+    },
+    {
+     "value": 1,
+     "label": "1 - Yes"
+    }
+   ],
+   "default": 0
+  },
+  {
+   "name": "Mother's qualification",
+   "section": "Family background",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 1,
+     "label": "Code 1"
+    },
+    {
+     "value": 2,
+     "label": "Code 2"
+    },
+    {
+     "value": 3,
+     "label": "Code 3"
+    },
+    {
+     "value": 4,
+     "label": "Code 4"
+    },
+    {
+     "value": 5,
+     "label": "Code 5"
+    },
+    {
+     "value": 6,
+     "label": "Code 6"
+    },
+    {
+     "value": 9,
+     "label": "Code 9"
+    },
+    {
+     "value": 10,
+     "label": "Code 10"
+    },
+    {
+     "value": 11,
+     "label": "Code 11"
+    },
+    {
+     "value": 12,
+     "label": "Code 12"
+    },
+    {
+     "value": 14,
+     "label": "Code 14"
+    },
+    {
+     "value": 18,
+     "label": "Code 18"
+    },
+    {
+     "value": 19,
+     "label": "Code 19"
+    },
+    {
+     "value": 22,
+     "label": "Code 22"
+    },
+    {
+     "value": 26,
+     "label": "Code 26"
+    },
+    {
+     "value": 27,
+     "label": "Code 27"
+    },
+    {
+     "value": 29,
+     "label": "Code 29"
+    },
+    {
+     "value": 30,
+     "label": "Code 30"
+    },
+    {
+     "value": 34,
+     "label": "Code 34"
+    },
+    {
+     "value": 35,
+     "label": "Code 35"
+    },
+    {
+     "value": 36,
+     "label": "Code 36"
+    },
+    {
+     "value": 37,
+     "label": "Code 37"
+    },
+    {
+     "value": 38,
+     "label": "Code 38"
+    },
+    {
+     "value": 39,
+     "label": "Code 39"
+    },
+    {
+     "value": 40,
+     "label": "Code 40"
+    },
+    {
+     "value": 41,
+     "label": "Code 41"
+    },
+    {
+     "value": 42,
+     "label": "Code 42"
+    },
+    {
+     "value": 43,
+     "label": "Code 43"
+    },
+    {
+     "value": 44,
+     "label": "Code 44"
+    }
+   ],
+   "default": 1
+  },
+  {
+   "name": "Father's qualification",
+   "section": "Family background",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 1,
+     "label": "Code 1"
+    },
+    {
+     "value": 2,
+     "label": "Code 2"
+    },
+    {
+     "value": 3,
+     "label": "Code 3"
+    },
+    {
+     "value": 4,
+     "label": "Code 4"
+    },
+    {
+     "value": 5,
+     "label": "Code 5"
+    },
+    {
+     "value": 6,
+     "label": "Code 6"
+    },
+    {
+     "value": 9,
+     "label": "Code 9"
+    },
+    {
+     "value": 10,
+     "label": "Code 10"
+    },
+    {
+     "value": 11,
+     "label": "Code 11"
+    },
+    {
+     "value": 12,
+     "label": "Code 12"
+    },
+    {
+     "value": 13,
+     "label": "Code 13"
+    },
+    {
+     "value": 14,
+     "label": "Code 14"
+    },
+    {
+     "value": 18,
+     "label": "Code 18"
+    },
+    {
+     "value": 19,
+     "label": "Code 19"
+    },
+    {
+     "value": 20,
+     "label": "Code 20"
+    },
+    {
+     "value": 22,
+     "label": "Code 22"
+    },
+    {
+     "value": 25,
+     "label": "Code 25"
+    },
+    {
+     "value": 26,
+     "label": "Code 26"
+    },
+    {
+     "value": 27,
+     "label": "Code 27"
+    },
+    {
+     "value": 29,
+     "label": "Code 29"
+    },
+    {
+     "value": 30,
+     "label": "Code 30"
+    },
+    {
+     "value": 31,
+     "label": "Code 31"
+    },
+    {
+     "value": 33,
+     "label": "Code 33"
+    },
+    {
+     "value": 34,
+     "label": "Code 34"
+    },
+    {
+     "value": 35,
+     "label": "Code 35"
+    },
+    {
+     "value": 36,
+     "label": "Code 36"
+    },
+    {
+     "value": 37,
+     "label": "Code 37"
+    },
+    {
+     "value": 38,
+     "label": "Code 38"
+    },
+    {
+     "value": 39,
+     "label": "Code 39"
+    },
+    {
+     "value": 40,
+     "label": "Code 40"
+    },
+    {
+     "value": 41,
+     "label": "Code 41"
+    },
+    {
+     "value": 42,
+     "label": "Code 42"
+    },
+    {
+     "value": 43,
+     "label": "Code 43"
+    },
+    {
+     "value": 44,
+     "label": "Code 44"
+    }
+   ],
+   "default": 37
+  },
+  {
+   "name": "Mother's occupation",
+   "section": "Family background",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "Code 0"
+    },
+    {
+     "value": 1,
+     "label": "Code 1"
+    },
+    {
+     "value": 2,
+     "label": "Code 2"
+    },
+    {
+     "value": 3,
+     "label": "Code 3"
+    },
+    {
+     "value": 4,
+     "label": "Code 4"
+    },
+    {
+     "value": 5,
+     "label": "Code 5"
+    },
+    {
+     "value": 6,
+     "label": "Code 6"
+    },
+    {
+     "value": 7,
+     "label": "Code 7"
+    },
+    {
+     "value": 8,
+     "label": "Code 8"
+    },
+    {
+     "value": 9,
+     "label": "Code 9"
+    },
+    {
+     "value": 10,
+     "label": "Code 10"
+    },
+    {
+     "value": 90,
+     "label": "Code 90"
+    },
+    {
+     "value": 99,
+     "label": "Code 99"
+    },
+    {
+     "value": 122,
+     "label": "Code 122"
+    },
+    {
+     "value": 123,
+     "label": "Code 123"
+    },
+    {
+     "value": 125,
+     "label": "Code 125"
+    },
+    {
+     "value": 131,
+     "label": "Code 131"
+    },
+    {
+     "value": 132,
+     "label": "Code 132"
+    },
+    {
+     "value": 134,
+     "label": "Code 134"
+    },
+    {
+     "value": 141,
+     "label": "Code 141"
+    },
+    {
+     "value": 143,
+     "label": "Code 143"
+    },
+    {
+     "value": 144,
+     "label": "Code 144"
+    },
+    {
+     "value": 151,
+     "label": "Code 151"
+    },
+    {
+     "value": 152,
+     "label": "Code 152"
+    },
+    {
+     "value": 153,
+     "label": "Code 153"
+    },
+    {
+     "value": 171,
+     "label": "Code 171"
+    },
+    {
+     "value": 173,
+     "label": "Code 173"
+    },
+    {
+     "value": 175,
+     "label": "Code 175"
+    },
+    {
+     "value": 191,
+     "label": "Code 191"
+    },
+    {
+     "value": 192,
+     "label": "Code 192"
+    },
+    {
+     "value": 193,
+     "label": "Code 193"
+    },
+    {
+     "value": 194,
+     "label": "Code 194"
+    }
+   ],
+   "default": 9
+  },
+  {
+   "name": "Father's occupation",
+   "section": "Family background",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "Code 0"
+    },
+    {
+     "value": 1,
+     "label": "Code 1"
+    },
+    {
+     "value": 2,
+     "label": "Code 2"
+    },
+    {
+     "value": 3,
+     "label": "Code 3"
+    },
+    {
+     "value": 4,
+     "label": "Code 4"
+    },
+    {
+     "value": 5,
+     "label": "Code 5"
+    },
+    {
+     "value": 6,
+     "label": "Code 6"
+    },
+    {
+     "value": 7,
+     "label": "Code 7"
+    },
+    {
+     "value": 8,
+     "label": "Code 8"
+    },
+    {
+     "value": 9,
+     "label": "Code 9"
+    },
+    {
+     "value": 10,
+     "label": "Code 10"
+    },
+    {
+     "value": 90,
+     "label": "Code 90"
+    },
+    {
+     "value": 99,
+     "label": "Code 99"
+    },
+    {
+     "value": 101,
+     "label": "Code 101"
+    },
+    {
+     "value": 102,
+     "label": "Code 102"
+    },
+    {
+     "value": 103,
+     "label": "Code 103"
+    },
+    {
+     "value": 112,
+     "label": "Code 112"
+    },
+    {
+     "value": 114,
+     "label": "Code 114"
+    },
+    {
+     "value": 121,
+     "label": "Code 121"
+    },
+    {
+     "value": 122,
+     "label": "Code 122"
+    },
+    {
+     "value": 123,
+     "label": "Code 123"
+    },
+    {
+     "value": 124,
+     "label": "Code 124"
+    },
+    {
+     "value": 131,
+     "label": "Code 131"
+    },
+    {
+     "value": 132,
+     "label": "Code 132"
+    },
+    {
+     "value": 134,
+     "label": "Code 134"
+    },
+    {
+     "value": 135,
+     "label": "Code 135"
+    },
+    {
+     "value": 141,
+     "label": "Code 141"
+    },
+    {
+     "value": 143,
+     "label": "Code 143"
+    },
+    {
+     "value": 144,
+     "label": "Code 144"
+    },
+    {
+     "value": 151,
+     "label": "Code 151"
+    },
+    {
+     "value": 152,
+     "label": "Code 152"
+    },
+    {
+     "value": 153,
+     "label": "Code 153"
+    },
+    {
+     "value": 154,
+     "label": "Code 154"
+    },
+    {
+     "value": 161,
+     "label": "Code 161"
+    },
+    {
+     "value": 163,
+     "label": "Code 163"
+    },
+    {
+     "value": 171,
+     "label": "Code 171"
+    },
+    {
+     "value": 172,
+     "label": "Code 172"
+    },
+    {
+     "value": 174,
+     "label": "Code 174"
+    },
+    {
+     "value": 175,
+     "label": "Code 175"
+    },
+    {
+     "value": 181,
+     "label": "Code 181"
+    },
+    {
+     "value": 182,
+     "label": "Code 182"
+    },
+    {
+     "value": 183,
+     "label": "Code 183"
+    },
+    {
+     "value": 192,
+     "label": "Code 192"
+    },
+    {
+     "value": 193,
+     "label": "Code 193"
+    },
+    {
+     "value": 194,
+     "label": "Code 194"
+    },
+    {
+     "value": 195,
+     "label": "Code 195"
+    }
+   ],
+   "default": 9
+  },
+  {
+   "name": "Debtor",
+   "section": "Finances",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "0 - No"
+    },
+    {
+     "value": 1,
+     "label": "1 - Yes"
+    }
+   ],
+   "default": 0
+  },
+  {
+   "name": "Tuition fees up to date",
+   "section": "Finances",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "0 - No"
+    },
+    {
+     "value": 1,
+     "label": "1 - Yes"
+    }
+   ],
+   "default": 1
+  },
+  {
+   "name": "Scholarship holder",
+   "section": "Finances",
+   "help": "",
+   "type": "select",
+   "options": [
+    {
+     "value": 0,
+     "label": "0 - No"
+    },
+    {
+     "value": 1,
+     "label": "1 - Yes"
+    }
+   ],
+   "default": 0
+  },
+  {
+   "name": "Unemployment rate",
+   "section": "Economy in the year of enrollment",
+   "help": "%",
+   "type": "number",
+   "min": 7.6,
+   "max": 16.2,
+   "step": 0.01,
+   "default": 11.1
+  },
+  {
+   "name": "Inflation rate",
+   "section": "Economy in the year of enrollment",
+   "help": "%",
+   "type": "number",
+   "min": -0.8,
+   "max": 3.7,
+   "step": 0.01,
+   "default": 1.4
+  },
+  {
+   "name": "GDP",
+   "section": "Economy in the year of enrollment",
+   "help": "growth, %",
+   "type": "number",
+   "min": -4.06,
+   "max": 3.51,
+   "step": 0.01,
+   "default": 0.32
+  },
+  {
+   "name": "Curricular units 1st sem (credited)",
+   "section": "First semester results",
+   "help": "units credited from earlier studies",
+   "type": "number",
+   "min": 0.0,
+   "max": 20.0,
+   "step": 1,
+   "default": 0.0
+  },
+  {
+   "name": "Curricular units 1st sem (enrolled)",
+   "section": "First semester results",
+   "help": "",
+   "type": "number",
+   "min": 0.0,
+   "max": 26.0,
+   "step": 1,
+   "default": 6.0
+  },
+  {
+   "name": "Curricular units 1st sem (evaluations)",
+   "section": "First semester results",
+   "help": "",
+   "type": "number",
+   "min": 0.0,
+   "max": 45.0,
+   "step": 1,
+   "default": 8.0
+  },
+  {
+   "name": "Curricular units 1st sem (approved)",
+   "section": "First semester results",
+   "help": "",
+   "type": "number",
+   "min": 0.0,
+   "max": 26.0,
+   "step": 1,
+   "default": 5.0
+  },
+  {
+   "name": "Curricular units 1st sem (grade)",
+   "section": "First semester results",
+   "help": "average, 0 to 20 scale",
+   "type": "number",
+   "min": 0.0,
+   "max": 18.875,
+   "step": 0.01,
+   "default": 12.29
+  },
+  {
+   "name": "Curricular units 1st sem (without evaluations)",
+   "section": "First semester results",
+   "help": "units with no exam taken",
+   "type": "number",
+   "min": 0.0,
+   "max": 12.0,
+   "step": 1,
+   "default": 0.0
+  }
+ ]
+}

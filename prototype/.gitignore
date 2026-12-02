@@ -1,0 +1,4 @@
+# Local Python environment and cache: recreated by run.bat, never upload to GitLab
+.venv/
+__pycache__/
+*.pyc

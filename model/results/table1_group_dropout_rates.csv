@@ -1,0 +1,9 @@
+Attribute,Group,n,Share_%,Dropout_rate_%
+Debtor,Non-debtor,3881,88.7,28.3
+Debtor,Debtor,493,11.3,61.9
+Tuition_unpaid,Tuition paid,3851,88.0,24.7
+Tuition_unpaid,Tuition unpaid,523,12.0,86.4
+No_scholarship,Scholar,1085,24.8,12.3
+No_scholarship,Non-scholar,3289,75.2,38.7
+Mature,Age < 25,3250,74.3,24.1
+Mature,Age ≥ 25,1124,25.7,55.3

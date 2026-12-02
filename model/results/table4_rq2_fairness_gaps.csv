@@ -1,0 +1,13 @@
+Phase,Model,Attribute,EOD,EOD_CI_low,EOD_CI_high,FPR_diff,FPR_CI_low,FPR_CI_high,AOD
+P0_enrollment,XGB,Debtor,0.243,0.14,0.349,0.355,0.202,0.508,0.299
+P0_enrollment,XGB,Tuition_unpaid,0.447,0.374,0.52,0.695,0.502,0.823,0.571
+P0_enrollment,XGB,No_scholarship,0.348,0.171,0.526,0.265,0.221,0.311,0.307
+P0_enrollment,XGB,Mature,0.362,0.265,0.459,0.575,0.476,0.667,0.469
+P1_after_sem1,LR,Debtor,0.135,0.053,0.211,0.262,0.101,0.429,0.199
+P1_after_sem1,LR,Tuition_unpaid,0.261,0.203,0.325,0.704,0.498,0.882,0.482
+P1_after_sem1,LR,No_scholarship,0.18,0.017,0.35,0.13,0.081,0.177,0.155
+P1_after_sem1,LR,Mature,0.182,0.104,0.26,0.112,0.021,0.197,0.147
+P2_after_sem2,XGB,Debtor,0.087,-0.012,0.178,0.139,0.003,0.291,0.113
+P2_after_sem2,XGB,Tuition_unpaid,0.239,0.171,0.305,0.623,0.389,0.846,0.431
+P2_after_sem2,XGB,No_scholarship,0.103,-0.045,0.273,0.076,0.029,0.12,0.089
+P2_after_sem2,XGB,Mature,0.209,0.127,0.29,0.107,0.027,0.192,0.158
